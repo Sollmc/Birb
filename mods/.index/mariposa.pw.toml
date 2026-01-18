@@ -1,0 +1,16 @@
+filename = 'mariposa-1.0.1-1.21.1.jar'
+name = 'Mariposa'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'b80182e44b5e1914e465f4f179b6e8243a1253bf496560abdb8ceb7052c00dbc97366c5f6d8996ecf98bc2027e6dc35cc9d1c30f5d2d19e779b780b6ecdbf911'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/udFHwV9z/versions/bAtqh1dN/mariposa-1.0.1-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'udFHwV9z'
+version = 'bAtqh1dN'

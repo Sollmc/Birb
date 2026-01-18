@@ -1,0 +1,16 @@
+filename = 'potionsauce-1.21-r1.jar'
+name = 'Potion Sauce'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '5b3861401d16600b298ccc4c7c668a93a2feafb78e734b953eac8b7922466d84225d3440a356073512a9a6524447fc033450b73016668cf32c4e639554728a53'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/btXizr0j/versions/4bK1wlvi/potionsauce-1.21-r1.jar'
+
+[update.modrinth]
+mod-id = 'btXizr0j'
+version = '4bK1wlvi'

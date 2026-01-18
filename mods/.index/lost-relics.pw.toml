@@ -1,0 +1,16 @@
+filename = 'lostrelics-1.21-r1.jar'
+name = 'Lost Relics'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'ade71a36cccc304ed5ab1a4b9487c3bdff8401e02b7fe40c36802e90f61d9773f25a9b488659fe858721d11b634a5e8f9048e2bfef36450952400d9b711b56b9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/xF60FXqO/versions/QwGXrecp/lostrelics-1.21-r1.jar'
+
+[update.modrinth]
+mod-id = 'xF60FXqO'
+version = 'QwGXrecp'

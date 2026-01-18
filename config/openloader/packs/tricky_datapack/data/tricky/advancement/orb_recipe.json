@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "acquire_enderpearl": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:ender_pearl"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "acquire_enderpearl"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tricky:orb_recipe"
+    ]
+  }
+}

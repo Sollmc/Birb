@@ -1,0 +1,16 @@
+filename = 'revive-1.1.0.jar'
+name = 'Revive'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '22ac2ef1bed770d334d72b197158169aca5fda6cfd16b98dafcc4ce121c994d2c34347bd96eb69f84a415d7bd661bf9f0f9928e60f13537a4d9c8d2956fb3de6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MGRhpQYp/versions/NQ6OPUUp/revive-1.1.0.jar'
+
+[update.modrinth]
+mod-id = 'MGRhpQYp'
+version = 'NQ6OPUUp'

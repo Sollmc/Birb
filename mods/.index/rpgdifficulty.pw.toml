@@ -1,0 +1,16 @@
+filename = 'rpgdifficulty-1.3.18.jar'
+name = 'RpgDifficulty'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '67a4578c17998bbb618606ed324e1b6dc9a5fc224324b01ebfa388134ec1b8ad063d34951d8ff5c4b65d20bd6cc0fb6b33711fe8307ffe9f3acd6fa01bf0178c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/G5AvCOPI/versions/fvmwn4Y2/rpgdifficulty-1.3.18.jar'
+
+[update.modrinth]
+mod-id = 'G5AvCOPI'
+version = 'fvmwn4Y2'

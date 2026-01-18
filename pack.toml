@@ -1,0 +1,13 @@
+name = "Birb"
+author = "sollmann"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7319059176995a870db7aff067bba1f422ad8b69bb2a9fc4c231fe587baf7ceb"
+
+[versions]
+minecraft = "1.21.1"
+quilt = "0.30.0-beta.0"

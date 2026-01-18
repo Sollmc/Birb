@@ -1,0 +1,16 @@
+filename = 'configurable-3.3.2+1.21.1-fabric.jar'
+name = 'Configurable'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = '0d63b0015579a1d0a2f1f918ed82d6510c302c58835df063fcab40168f12f40e3960dca34d59389cd60fb7e655736f126d23c885184894aa38855690fcde9f25'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/lGffrQ3O/versions/PT4XibkI/configurable-3.3.2%2B1.21.1-fabric.jar'
+
+[update.modrinth]
+mod-id = 'lGffrQ3O'
+version = 'PT4XibkI'

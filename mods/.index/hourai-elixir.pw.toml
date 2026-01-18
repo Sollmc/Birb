@@ -1,0 +1,16 @@
+filename = 'houraielixir-1.21-r1.jar'
+name = 'Hourai Elixir'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'fed2aa9056706bdbfd87a81232ead5aff3430dcfd02f546bc54d88221d659674a0d40e4d6832e619446881600e2a56d0ad73397a0d1551b32a01aeb192cd3397'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/x9g0PfeS/versions/FbWtHPyC/houraielixir-1.21-r1.jar'
+
+[update.modrinth]
+mod-id = 'x9g0PfeS'
+version = 'FbWtHPyC'

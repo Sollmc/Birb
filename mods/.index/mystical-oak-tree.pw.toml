@@ -1,0 +1,16 @@
+filename = 'mysticaloaktree-1.21-1.13-fabric.jar'
+name = 'Mystical Oak Tree'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '64ad7081528f0e783fa5f0e0bc62e59c93474d698fc71d7e65933178ec588d75250a1673d4b457216ceb30da1e30fd7110915c84ea6f103172eb57ae378aced5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/eUma2vmY/versions/xSFqbu1U/mysticaloaktree-1.21-1.13-fabric.jar'
+
+[update.modrinth]
+mod-id = 'eUma2vmY'
+version = 'xSFqbu1U'
