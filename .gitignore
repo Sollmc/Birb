@@ -2,4 +2,7 @@
 *.zip
 
 # Exclude exported Modrinth modpacks
+
 *.mrpack
+*.DS_Store
+*.xcodeproj
